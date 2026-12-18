@@ -2,7 +2,7 @@
 
 Backend / full-stack developer with a finance background. Montréal, Canada.
 
-**Master of Applied Computing @ Wilfrid Laurier University (GPA 11.4 / 12.0)**  
+**Master of Applied Computing @ Wilfrid Laurier University (GPA 11.56 / 12.0)**  
 **Master of Science in Finance · Passed Level I of the CFA Program**
 
 I build backend services in Python (FastAPI) and Java (Spring Boot), and the React and Next.js frontends that go with them. What I care about is the unglamorous part: data models that hold up, migrations that actually run, tests that catch things, and reviewable AI features with visible source citations.
